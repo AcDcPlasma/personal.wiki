@@ -1,0 +1,1 @@
+git rev-parse [branch] : show SHA-1 of specified branch
